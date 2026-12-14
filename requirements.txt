@@ -1,0 +1,9 @@
+numpy>=1.26,<3.0
+pandas>=2.1
+scipy>=1.12
+pyarrow>=15.0
+PyYAML>=6.0
+pvlib>=0.11
+scikit-learn>=1.4
+torch>=2.2
+catboost>=1.2

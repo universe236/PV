@@ -1,0 +1,39 @@
+# Core physical, cost, and optimization parameters
+project:
+  name: rooftop-pv-heat-adaptation
+  seed: 42
+
+pv_module:
+  name: MonoSi_550W_Typical
+  eta_stc: 0.213
+  gamma_p: -0.0035
+  t_ref_c: 25.0
+  alpha_pv: 0.88
+  eps_front: 0.85
+  eps_back: 0.88
+  module_length_m: 2.278
+  system_derate: 0.86
+
+installation_modes:
+  flush:           {gap_m: [0.05, 0.15], tilt_deg: [0.0, 10.0],  capex_cny_per_w: 3.10}
+  standard_rack:   {gap_m: [0.20, 0.60], tilt_deg: [10.0, 35.0], capex_cny_per_w: 3.45}
+  elevated_canopy: {gap_m: [1.20, 2.00], tilt_deg: [5.0, 25.0],  capex_cny_per_w: 4.15}
+
+building_prototype:
+  floor_area_m2: 100.0
+  story_height_m: 2.9
+  internal_gain_w_m2: 4.3
+  infiltration_ach: 0.5
+  natural_ventilation: {trigger_indoor_c: 26.0, max_vent_ach: 4.0}
+  hvac_setpoint_cool_c: 26.0
+  hvac_setpoint_heat_c: 18.0
+  roof_u_tiers:
+    tier_0_uninsulated: {u_w_m2k: 3.20, insul_mm: 0}
+    tier_1_early_code:  {u_w_m2k: 1.25, insul_mm: 20}
+    tier_2_mid_code:    {u_w_m2k: 0.65, insul_mm: 50}
+    tier_3_modern_code: {u_w_m2k: 0.35, insul_mm: 100}
+
+optimization:
+  target_pv_area_fraction: 0.20
+  budget_delta_main: 0.00
+  alpha_grid_points: 41
