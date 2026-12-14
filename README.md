@@ -1,4 +1,4 @@
-# Turning Rooftop Solar into Urban Heat-Adaptation Infrastructure at Near-Zero Generation Cost
+# Siting rooftop solar for urban heat adaptation at low generation cost 
 
 Core modeling, surrogate training, exact siting optimization, policy-rule evaluation, and robustness analysis code accompanying the manuscript. Pre-assembled building inventories and weather inputs are treated as given; raw data-acquisition scripts are omitted.
 
